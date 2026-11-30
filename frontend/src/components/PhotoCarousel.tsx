@@ -166,7 +166,7 @@ export default function PhotoCarousel() {
       <div className="container photo-carousel-header">
         <div className="photo-carousel-brand">
           <span className="photo-carousel-tag">Meet, meditate, celebrate</span>
-          <h2 className="photo-carousel-title">It’s time for meditative holidays</h2>
+          <h2 className="photo-carousel-title">It’s Time For Meditative Holidays</h2>
           <p className="photo-carousel-sub">
             Step away from the city noise and come to this valley where you can breathe in the pure
             air, swim in the fresh spring water, and dive deep into OSHO Meditations.

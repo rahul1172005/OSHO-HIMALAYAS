@@ -15,7 +15,7 @@ export default function FaqSection() {
       <div className="container container-narrow">
         {/* ELEAT-STYLE HEADER */}
         <div className="faq-header text-center">
-          <h2 className="faq-title">Got questions?</h2>
+          <h2 className="faq-title">Got Questions?</h2>
           <p className="faq-subtitle">Frequently asked questions</p>
         </div>
 

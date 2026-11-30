@@ -16,11 +16,12 @@ import Footer from "@/components/Footer";
 import {
   TESTIMONIAL_REVIEWS_INTERNATIONAL,
   TESTIMONIAL_REVIEWS_DOMESTIC,
+  TESTIMONIAL_REVIEWS_DISCOVER,
 } from "@/lib/landingData";
 
 export interface LandingPageProps {
   formSource?: string;
-  testimonialVariant?: "international" | "domestic";
+  testimonialVariant?: "international" | "domestic" | "discover";
 }
 
 export default function LandingPage({
@@ -29,10 +30,11 @@ export default function LandingPage({
 }: LandingPageProps) {
   const [selectedCourse, setSelectedCourse] = useState<string>("");
 
-  const reviews =
-    testimonialVariant === "domestic"
-      ? TESTIMONIAL_REVIEWS_DOMESTIC
-      : TESTIMONIAL_REVIEWS_INTERNATIONAL;
+  const reviews = {
+    international: TESTIMONIAL_REVIEWS_INTERNATIONAL,
+    domestic: TESTIMONIAL_REVIEWS_DOMESTIC,
+    discover: TESTIMONIAL_REVIEWS_DISCOVER,
+  }[testimonialVariant];
 
   return (
     <>
@@ -58,11 +60,11 @@ export default function LandingPage({
         {/* SECTION 6: HOW TO REACH HERE */}
         <HowToReach />
 
-        {/* SECTION 7: FAQS */}
-        <FaqSection />
-
-        {/* SECTION 8: VIRTUAL CAMPUS TOUR 360° */}
+        {/* SECTION 7: VIRTUAL CAMPUS TOUR 360° */}
         <VirtualTour />
+
+        {/* SECTION 8: FAQS */}
+        <FaqSection />
 
         {/* SECTION 9: GET IN TOUCH */}
         <ContactSection

@@ -10,7 +10,7 @@ export default function DiscoverPage() {
   return (
     <LandingPage
       formSource="Insta"
-      testimonialVariant="domestic"
+      testimonialVariant="discover"
     />
   );
 }

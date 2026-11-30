@@ -74,13 +74,13 @@ export default function ContactSection({
         {/* HEADER */}
         <div className="contact-header text-center">
           <span className="contact-kicker">We’re waiting</span>
-          <h2 className="contact-title">Get in touch</h2>
+          <h2 className="contact-title">Get In Touch</h2>
           <p className="contact-subtitle">
             We&apos;d love to hear from you. Reach out with any questions about our meditation
             courses.
           </p>
           <div className="contact-pricing-pill">
-            Packages starting <strong>€ 29 / Rs 3,200 per day</strong> (covers meditations, stay,
+            Packages starting <strong>€ 29 / Rs 3,200 / $ 35 per day</strong> (covers meditations, stay,
             food, swimming pool, gym, &amp; library).
           </div>
 

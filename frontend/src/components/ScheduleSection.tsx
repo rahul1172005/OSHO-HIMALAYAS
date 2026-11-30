@@ -71,7 +71,7 @@ export default function ScheduleSection({ onSelectCourse }: ScheduleSectionProps
           </p>
 
           <p className="schedule-package-note">
-            Packages starting <strong>Rs 3,200 / € 29 per day</strong> (covers meditations, stay,
+            Packages starting <strong>Rs 3,200 / € 29 / $ 35 per day</strong> (covers meditations, stay,
             food, swimming pool, gym, &amp; library).
           </p>
 

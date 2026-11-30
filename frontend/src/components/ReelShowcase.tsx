@@ -348,7 +348,7 @@ export default function ReelShowcase() {
         {/* HEADER TEXT */}
         <div className="reel-header text-center">
           <h2 className="reel-title">
-            Meditation is active and fun in this Himalayan valley
+            Meditation Is Active And Fun In This Himalayan Valley
           </h2>
           <p className="reel-description">
             It’s not just sitting with eyes closed. The inner journey can be rich with music,

@@ -185,13 +185,6 @@ export const GALLERY_PHOTOS: string[] = [
 // -----------------------------------------------------------------------------
 export const SCHEDULE_COURSES: ScheduleCourse[] = [
   {
-    id: "tantra-alchemy",
-    title: "Tantra: The Inner Alchemy",
-    dates: "Nov 20 - 25",
-    tagline: "Meet yourself and life more fully.",
-    image: "https://oshohimalayascom.swipepages.media/2026/9/65426ca89707d10018b3de0d/osho-heart-festival--2--500.webp",
-  },
-  {
     id: "vigyan-bhairav-dec",
     title: "Vigyan Bhairav Tantra",
     dates: "Dec 03 - 07",
@@ -261,6 +254,13 @@ export const SCHEDULE_COURSES: ScheduleCourse[] = [
     tagline: "Get the most out of your meditation by knowing the science behind it.",
     image: "https://oshohimalayascom.swipepages.media/2026/10/65426ca89707d10018b3de0d/rama---all-course-posters--1--500.webp",
   },
+  {
+    id: "tantra-alchemy-mar",
+    title: "Tantra: The Inner Alchemy",
+    dates: "Mar 12 - 17",
+    tagline: "Meet yourself and life more fully.",
+    image: "https://oshohimalayascom.swipepages.media/2026/9/65426ca89707d10018b3de0d/osho-heart-festival--2--500.webp",
+  },
   // NEW COURSES AFTER MARCH:
   {
     id: "colours-of-life",
@@ -268,6 +268,13 @@ export const SCHEDULE_COURSES: ScheduleCourse[] = [
     dates: "Mar 19 - 23",
     tagline: "Laugh your way to meditation & self-love.",
     image: "https://oshohimalayascom.swipepages.media/2026/10/65426ca89707d10018b3de0d/osho-heart-festival--9--500.webp",
+  },
+  {
+    id: "be-yourself",
+    title: "Be Yourself – Find Your Truth",
+    dates: "Mar 25 - 29",
+    tagline: "A deep journey to explore and learn to let go of your old conditioning and rediscover your original face.",
+    image: "/courses/be-yourself.webp",
   },
   {
     id: "in-tune-with-nature",
@@ -310,6 +317,20 @@ export const SCHEDULE_COURSES: ScheduleCourse[] = [
     dates: "May 27 - 31",
     tagline: "Explore the depths of meditation.",
     image: "https://oshohimalayascom.swipepages.media/2026/8/65426ca89707d10018b3de0d/vigyan-bhairav-tantra-500.webp",
+  },
+  {
+    id: "chakra-experience-may",
+    title: "The Chakra Experience",
+    dates: "May 19 - 24",
+    tagline: "An in-depth course to explore our seven energy centers through meditation.",
+    image: "/courses/chakra.webp",
+  },
+  {
+    id: "path-of-love-may",
+    title: "Path of Love",
+    dates: "May 27 - 31",
+    tagline: "A course in conscious relating & intimacy.",
+    image: "/courses/path-of-love.webp",
   },
   // ALL-YEAR IMMERSION RETREATS
   {
@@ -452,6 +473,20 @@ export const TESTIMONIAL_REVIEWS_DOMESTIC: TestimonialReview[] = [
   },
 ];
 
+// /discover only
+export const TESTIMONIAL_REVIEWS_DISCOVER: TestimonialReview[] = [
+  ...TESTIMONIAL_REVIEWS_DOMESTIC,
+  ...TESTIMONIAL_REVIEWS_INTERNATIONAL.filter((r) => r.id === "greta" || r.id === "max"),
+  {
+    id: "siddharth-pandit",
+    name: "Siddharth Pandit",
+    location: "India",
+    quote: "Siddharth Pandit from Mumbai shares his experience at OSHO Himalayas.",
+    thumbnail: "/thumbnails/siddharth-mumbai.jpg",
+    videoSrc: "/siddharth-mumbai.mp4",
+  },
+];
+
 export const TESTIMONIAL_REVIEWS: TestimonialReview[] = TESTIMONIAL_REVIEWS_INTERNATIONAL;
 
 // -----------------------------------------------------------------------------
@@ -471,7 +506,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     ],
   },
   {
-    question: "Is Osho meditations for me?",
+    question: "Are Osho meditations for me?",
     answer:
       "Osho’s techniques are for everyone. In fact, for the modern man nothing works better than the meditations designed scientifically by Osho.",
   },
@@ -506,7 +541,7 @@ export const HOW_TO_REACH_INFO = {
   mapImage:
     "https://oshohimalayascom.swipepages.media/2026/8/65426ca89707d10018b3de0d/chatgpt-image-aug-4--2026--11_04_35-pm-1500.webp",
   bulletPoints: [
-    "THE BEST WAY: Daily flights are available from New Delhi to Dharamshala (Kangra/Gaggal/DHM Airport). Our resort is just a 45 cab drive from Dharamshala (DHM) Airport.",
+    "Daily flights are available from New Delhi & Chandigarh to Dharamshala (Kangra/Gaggal/DHM Airport). Our resort is just a 45-minute drive from Dharamshala (DHM) Airport.",
     "Other options: Several inter-state Volvo buses are available to Dharamshala from most northern cities of India, including New Delhi.",
     "Vande Bharat Express train from New Delhi to Amb Andaura takes just 5:15 hours. A cab or a bus ride from Amb Andaura to OSHO Himalayas takes about 2:30 hours.",
     "Let us know a few days in advance. We will help you get in touch with a local cab operator who is regular in this locality.",
