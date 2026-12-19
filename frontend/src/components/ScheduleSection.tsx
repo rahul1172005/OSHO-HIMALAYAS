@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { SCHEDULE_COURSES, ScheduleCourse } from "@/lib/landingData";
+import { scrollToId } from "@/lib/scrollToId";
 
 interface ScheduleSectionProps {
   onSelectCourse?: (courseTitle: string) => void;
@@ -26,10 +27,7 @@ export default function ScheduleSection({ onSelectCourse }: ScheduleSectionProps
     if (onSelectCourse) {
       onSelectCourse(course.title);
     }
-    const contactElem = document.getElementById("contact-us");
-    if (contactElem) {
-      contactElem.scrollIntoView({ behavior: "smooth" });
-    }
+    scrollToId("contact-us");
   };
 
   const renderCourseCard = (course: ScheduleCourse) => (

@@ -13,6 +13,7 @@ import VirtualTour from "@/components/VirtualTour";
 import ContactSection from "@/components/ContactSection";
 import FloatingBar from "@/components/FloatingBar";
 import Footer from "@/components/Footer";
+import AnchorScroll from "@/components/AnchorScroll";
 import {
   TESTIMONIAL_REVIEWS_INTERNATIONAL,
   TESTIMONIAL_REVIEWS_DOMESTIC,
@@ -38,6 +39,8 @@ export default function LandingPage({
 
   return (
     <>
+      <AnchorScroll />
+
       {/* MENU: APPEARS AFTER SCROLLING PAST FIRST SECTION */}
       <Header />
 
