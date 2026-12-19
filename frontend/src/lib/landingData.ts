@@ -185,24 +185,10 @@ export const GALLERY_PHOTOS: string[] = [
 // -----------------------------------------------------------------------------
 export const SCHEDULE_COURSES: ScheduleCourse[] = [
   {
-    id: "vigyan-bhairav-dec",
-    title: "Vigyan Bhairav Tantra",
-    dates: "Dec 03 - 07",
-    tagline: "Explore the depths of meditation.",
-    image: "https://oshohimalayascom.swipepages.media/2026/8/65426ca89707d10018b3de0d/vigyan-bhairav-tantra-500.webp",
-  },
-  {
-    id: "born-again",
-    title: "OSHO Born Again",
-    dates: "Dec 13 - 21",
-    tagline: "Get back your lost childhood.",
-    image: "https://oshohimalayascom.swipepages.media/2026/8/65426ca89707d10018b3de0d/osho-born-again-500.webp",
-  },
-  {
     id: "path-of-love",
     title: "Path of Love",
     dates: "Dec 24 - 28",
-    tagline: "A course in conscious relating & intimacy.",
+    tagline: "A course in conscious relating.",
     image: "https://oshohimalayascom.swipepages.media/2026/8/65426ca89707d10018b3de0d/path-of-love-500.webp",
   },
   {
@@ -314,7 +300,7 @@ export const SCHEDULE_COURSES: ScheduleCourse[] = [
   {
     id: "vigyan-bhairav-may",
     title: "Vigyan Bhairav Tantra",
-    dates: "May 27 - 31",
+    dates: "May 13 - 17",
     tagline: "Explore the depths of meditation.",
     image: "https://oshohimalayascom.swipepages.media/2026/8/65426ca89707d10018b3de0d/vigyan-bhairav-tantra-500.webp",
   },
@@ -329,7 +315,7 @@ export const SCHEDULE_COURSES: ScheduleCourse[] = [
     id: "path-of-love-may",
     title: "Path of Love",
     dates: "May 27 - 31",
-    tagline: "A course in conscious relating & intimacy.",
+    tagline: "A course in conscious relating.",
     image: "/courses/path-of-love.webp",
   },
   // ALL-YEAR IMMERSION RETREATS
